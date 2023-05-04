@@ -282,7 +282,24 @@ None.
 None.
 
 #### Example Usage
-```c++
-arduinoCopy code
+```
 tare();
+```
+
+### `get_weight()`
+
+#### Functionality
+This function retrieves the current weight measurement from the connected scale, and calculates the weight value based on the previously calibrated value. It subtracts 158 from the result to adjust for any offset or bias in the measurement. It then returns the weight value.
+
+#### Parameters
+None.
+
+#### Return Values
+- `weight` (long): the current weight value in grams.
+
+#### Example Usage
+```
+long weight = get_weight();
+Serial.print("Current weight: ");
+Serial.println(weight);
 ```
