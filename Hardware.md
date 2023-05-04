@@ -270,3 +270,19 @@ std::map<String, int> config = get_config();
 int measure_interval = config["MEASURE"];
 int post_interval = config["POST"];
 ```
+
+### `tare()`
+#### Functionality
+This function performs the tare operation on the connected scale, which sets the current weight measurement to zero. It then prompts the user to remove any weights from the scale, waits for 5 seconds, and retrieves the current reading from the scale. It then prompts the user to input a calibration weight and retrieves the current reading from the scale again. It calculates the calibration value as the ratio of the difference between the two readings and the calibration weight.
+
+#### Parameters
+None.
+
+#### Return Values
+None.
+
+#### Example Usage
+```c++
+arduinoCopy code
+tare();
+```
