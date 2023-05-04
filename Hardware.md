@@ -303,3 +303,19 @@ long weight = get_weight();
 Serial.print("Current weight: ");
 Serial.println(weight);
 ```
+
+### `start_loadcell()`
+
+#### Functionality
+This function initializes the load cell connected to the specified DOUT and SCK pins. It then sets the scale factor for the load cell, which is used to convert the raw readings to weight values.
+
+#### Parameters
+None.
+
+#### Return Values
+None.
+
+#### Example Usage
+```
+start_loadcell();
+```
