@@ -4,6 +4,7 @@ Beeska is an IoT project that helps beekeepers monitor their beehives remotely. 
 
 ## Hardware:
 The hardware used in the project includes an ESP8266 Wi-Fi module, DHT20 temperature and humidity sensor, ==HX711== load cell amplifier, and a load cell. The ESP8266 Wi-Fi module is used to connect the system to the internet. The DHT20 sensor is used to monitor the temperature and humidity of the hive. The ==HX711== amplifier and the load cell are used to measure the weight of the hive.
+
 ![image](https://github.com/BEEgax/BeeGax/assets/55692423/544810ca-43fd-4339-9b0f-48d32e47cf4d)
 
 ## Software:
