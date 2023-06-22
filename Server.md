@@ -7,6 +7,14 @@ You will find the Server - code in the _server_ branch
 The Server is implemented in Django.
 MySql is used as database.
 
+### Django
+
+Django is a Content-Management-System
+it provides a webserver for serving a website and an ORM for manipulating data in a database.
+
+In Django you can create apps.
+We have one app for the API and an app for the frontend.
+
 ### Data model
 
 **Hive**
@@ -24,6 +32,16 @@ MySql is used as database.
 
 The hardware send data to the server and the server to the frontend by a REST-Framework
 
+In the api app there is a file named **views.py**
+in this file there are the functions that handle request at the REST URLs.
+
+API URLs are the following:
+
+api/hive/ - get all hives, post hive
+api/hive/<int:hive_id> - get, patch, delete specific hive
+api/measurement - all measurements
+api/measurement/<int:hive_id> - all measurements of a hive
+api/measurement/<int:hive_id>/<int:starttime>/<int:endtime> - measurements in a specific timeframe of a hive
 
 ## Setup
 
