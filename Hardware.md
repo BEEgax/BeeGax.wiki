@@ -16,6 +16,21 @@ The sensor data acquisition module is responsible for reading the data from the 
 ## JSON Formatting and Transmission:
 The JSON formatting and transmission module is responsible for converting the sensor data into a JSON format and transmitting it to the web server. The JSON data is stored in a buffer and sent to the server using the HTTP protocol.
 
+Here is an example of JSON that is send to the server:
+
+```JSON
+{
+    "data": {
+        "key": "nc8a2dan",
+        "measurements": [
+            {"value": 24.2, "value_type": 1, "date": 1687416590},
+            {"value": 40.7, "value_type": 0, "date": 1687416612},
+            {"value": 12.2, "value_type": 2, "date": 1687416590}
+        ]
+    }
+}
+```
+
 ## Web Interface:
 The beekeeper can configure the system using the web interface.
 
