@@ -37,11 +37,11 @@ in this file there are the functions that handle request at the REST URLs.
 
 API URLs are the following:
 
-api/hive/ - get all hives, post hive
-api/hive/<int:hive_id> - get, patch, delete specific hive
-api/measurement - all measurements
-api/measurement/<int:hive_id> - all measurements of a hive
-api/measurement/<int:hive_id>/<int:starttime>/<int:endtime> - measurements in a specific timeframe of a hive
+- api/hive/ - get all hives, post hive
+- api/hive/<int:hive_id> - get, patch, delete specific hive
+- api/measurement - all measurements
+- api/measurement/<int:hive_id> - all measurements of a hive
+- api/measurement/<int:hive_id>/<int:starttime>/<int:endtime> - measurements in a specific timeframe of a hive
 
 ## Setup
 
