@@ -9,6 +9,8 @@ MySql is used as database.
 
 ### Django
 
+For working with the server, you need 
+
 Django is a Content-Management-System
 it provides a webserver for serving a website and an ORM for manipulating data in a database.
 
